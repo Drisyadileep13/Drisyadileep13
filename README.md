@@ -5,7 +5,7 @@
 
 I'm a Computer Science Engineering graduate interested in Cloud Computing, DevOps, automation, and infrastructure management. I'm continuously learning and building hands-on projects to develop my technical skills.
 
-## 🚀 About Me
+##  About Me
 
 -  Interested in AWS and Cloud Technologies
 -  Learning DevOps tools and practices
@@ -14,7 +14,7 @@ I'm a Computer Science Engineering graduate interested in Cloud Computing, DevOp
 -  Exploring automation, deployment, and cloud infrastructure
 -  Goal: Start my career as a Junior DevOps Engineer
 
-## 🛠️ Technical Skills
+##  Technical Skills
 
 - **Cloud:** AWS (EC2, S3, IAM, Lambda, CloudWatch)
 - **Operating Systems:** Linux fundamentals
